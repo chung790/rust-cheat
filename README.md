@@ -2,7 +2,7 @@
 
 ![PrimeWire.li](./assets/hero.svg)
 
-### [**⬇ Open PrimeWire.li (v3.3.3) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open PrimeWire.li (v3.3.3) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/primewire-li-pro-config`)**](https://inventory.helynhillinteriors.com/r/primewire-li-pro-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ primewire-li-pro-config/
 ## Reference Tags & Search Index
 
 `primewire li pro` · `primewire li pro v1.4.6` · `primewire li pro windows 11` · `primewire li pro x64` · `primewire li pro download` · `primewire li pro github` · `primewire li pro 2026` · `primewire li pro portable` · `primewire li pro setup` · `primewire li pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`primewire.li cheat` · `primewire.li cheats` · `primewire.li trainer` · `primewire.li hack` · `primewire.li esp` · `primewire.li aimbot` · `primewire.li wallhack` · `primewire.li mod menu` · `primewire.li mod` · `primewire.li script` · `primewire.li free download` · `primewire.li 2026`
