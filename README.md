@@ -1,59 +1,24 @@
-# PrimeWire.li — Client Plugin & Configuration Pack (v3.3.3 · Windows 10/11 x64)
+<div align="center">
 
-![PrimeWire.li](./assets/hero.svg)
+# Rust Cheat, External ESP & Recoil Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open PrimeWire.li (v3.3.3) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/primewire-li-pro-config`)**](https://inventory.helynhillinteriors.com/r/primewire-li-pro-config)
+### [**⬇ DOWNLOAD RUST CHEAT, EXTERNAL ESP & RECOIL SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://usg-pg.staging.technopath.dev/r/rust-cheat)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://usg-pg.staging.technopath.dev/r/rust-cheat)](https://usg-pg.staging.technopath.dev/r/rust-cheat)**
 
----
-
-## Plugin & Loader Architecture (`PrimeWire.li` v3.3.3)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/primewire_li_pro_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Interface Snapshot (`v3.3.3` · x64)
+## Overview & Compatibility
 
-![PrimeWire.li Interface](./assets/interface_preview.svg)
+**Rust Cheat, External ESP & Recoil Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/primewire_li_pro_config.json`)
-
-```json
-{
-  "package": "primewire-li-pro-config",
-  "target": "PrimeWire.li",
-  "version": "v3.3.3",
-  "arch": "x86_64",
-  "salt": "ca926e"
-}
-```
-
-## Repository Layout
-
-```text
-primewire-li-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/primewire_li_pro_config.json
-├── src/core_ca92.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://usg-pg.staging.technopath.dev/r/rust-cheat**](https://usg-pg.staging.technopath.dev/r/rust-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`primewire li pro` · `primewire li pro v1.4.6` · `primewire li pro windows 11` · `primewire li pro x64` · `primewire li pro download` · `primewire li pro github` · `primewire li pro 2026` · `primewire li pro portable` · `primewire li pro setup` · `primewire li pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`primewire.li cheat` · `primewire.li cheats` · `primewire.li trainer` · `primewire.li hack` · `primewire.li esp` · `primewire.li aimbot` · `primewire.li wallhack` · `primewire.li mod menu` · `primewire.li mod` · `primewire.li script` · `primewire.li free download` · `primewire.li 2026`
+`rust cheat, external esp & recoil script script` · `rust cheat, external esp & recoil script cheat` · `rust cheat, external esp & recoil script cheats` · `rust cheat, external esp & recoil script hack` · `rust cheat, external esp & recoil script executor` · `rust cheat, external esp & recoil script keyless` · `rust cheat, external esp & recoil script auto farm` · `rust cheat, external esp & recoil script esp` · `rust cheat, external esp & recoil script aimbot` · `rust cheat, external esp & recoil script mod menu` · `rust cheat, external esp & recoil script download` · `rust cheat, external esp & recoil script 2026`
